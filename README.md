@@ -1,3 +1,5 @@
+<img src="./assets/header.svg" width="100%" alt="Maizan Insani Akbar" />
+
 <div align="center">
 
 **بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ**
