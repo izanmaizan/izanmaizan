@@ -1,5 +1,3 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,40:1e3a8a,100:2563eb&height=200&text=Maizan%20Insani%20Akbar&fontSize=48&fontColor=e2e8f0&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20System%20Analyst%20%C2%B7%20Health-tech%20%26%20Computer%20Vision&descAlignY=60&descColor=93c5fd&descSize=16&section=header" width="100%" />
-
 <div align="center">
 
 **بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ**
