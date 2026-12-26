@@ -40,7 +40,7 @@ Software Engineer dan System Analyst dengan pengalaman membangun, mengembangkan,
 
 ## 🚀 Proyek unggulan
 
-Kode aplikasi rumah sakit bersifat private. Setiap proyek punya **repo studi kasus publik** berisi konteks, fitur, arsitektur, stack, dan hasil.
+Kode proyek ini bersifat private. Setiap proyek punya **repo studi kasus publik** berisi konteks, fitur, arsitektur, stack, dan hasil.
 
 | Proyek | Ringkasan | Stack | Studi kasus |
 |:---|:---|:---|:---:|
@@ -51,6 +51,10 @@ Kode aplikasi rumah sakit bersifat private. Setiap proyek punya **repo studi kas
 | **Sherlock BANGSAMSIR** | Bank sampah & koperasi ekonomi sirkular RS, sekolah, instansi. Di Play Store | Next.js · Expo · MySQL · Socket.IO | [sherlock-bangsamsir-docs](https://github.com/izanmaizan/sherlock-bangsamsir-docs) |
 | **Website RSUD M. Natsir** | Situs resmi rumah sakit, proxy API internal, GitLab CI/CD + Docker Swarm | Next.js 14 · TypeScript | [rsud-mnatsir-docs](https://github.com/izanmaizan/rsud-mnatsir-docs) |
 | **Coffee Harvest AI** (tesis S2) | YOLOv11m + XGBoost: mAP@0.5 **0,853**, MAE panen **9,76 hari**, R² **0,857** | FastAPI · Svelte · PostGIS | [coffee-harvest-ai-docs](https://github.com/izanmaizan/coffee-harvest-ai-docs) |
+| **Nur Group ERP** | ERP tiga unit usaha. Gemini menulis ringkasan keuangan, angkanya diperiksa terhadap database | React · Express · MySQL · Gemini | [erp-docs](https://github.com/izanmaizan/erp-docs) |
+| **NicFit** 🥇 | Pendamping berhenti merokok: tanya jawab RAG dan prediksi regresi linear | React · Express · MariaDB · Gemini | [nicfit-docs](https://github.com/izanmaizan/nicfit-docs) |
+| **CPSP** | Checkpoint truk semen: geofence, peringatan otomatis, SPK AHP + TOPSIS | React · Express · MariaDB | [cpsp-docs](https://github.com/izanmaizan/cpsp-docs) |
+| **agentOffice** | Kantor 3D berisi 15 agent AI dengan tool calling dan delegasi | Three.js · Express · LLM | [agentOffice-docs](https://github.com/izanmaizan/agentOffice-docs) |
 
 **Riset AI/CV publik:** [yolov11-cabai](https://github.com/izanmaizan/yolov11-cabai) · [PPE-Detection-YOLOv8](https://github.com/izanmaizan/PPE-Detection-YOLOv8) · [grade-coffee](https://github.com/izanmaizan/grade-coffee) (inspeksi green bean, dibukukan ISBN 978-623-185-791-0) · [bank-transaction-ml-analysis](https://github.com/izanmaizan/bank-transaction-ml-analysis)
 
@@ -62,6 +66,7 @@ Kode aplikasi rumah sakit bersifat private. Setiap proyek punya **repo studi kas
 |:---|:---|
 | **Produksi** | TypeScript, JavaScript, Next.js, React, Node.js/Express, Laravel, PHP, Python, FastAPI, SQL, PostgreSQL/PostGIS, MySQL/MariaDB, Redis, REST API, React Native (Expo), Docker, Nginx, Linux, Git, Svelte |
 | **AI / ML** | YOLOv8, YOLOv11, XGBoost, PyTorch, OpenCV, Optuna, evaluasi model per kelas |
+| **LLM** | Gemini API, RAG, LangChain, LangGraph, tool calling |
 | **Analisis sistem** | Pengumpulan kebutuhan, DFD/ERD/flowchart, analisis proses bisnis, review spesifikasi teknis, UAT |
 | **Sedang dipelajari** *(proyek latihan, belum produksi)* | Go, Rust, Java (Spring Boot), Kotlin, Dart (Flutter), Solidity |
 
