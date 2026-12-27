@@ -26,6 +26,13 @@ jobs:
             dist/snake-2025.svg?from_date=2025-01-01&to_date=2025-12-31&palette=github-dark
             dist/snake-dark.svg?palette=github-dark
 
+      - name: Save streak SVG, keep the last good copy on failure
+        run: |
+          ambil() { curl -sfL -m 60 --retry 3 "$1" -o /tmp/streak.svg && grep -q "<svg" /tmp/streak.svg; }
+          ambil "https://streak-stats.demolab.com?user=${{ github.repository_owner }}&theme=dark&hide_border=true&background=020617&stroke=00d4ff&ring=1d4ed8&fire=38bdf8&currStreakLabel=00d4ff&sideLabels=7dd3fc&dates=64748b" \
+            || ambil "https://raw.githubusercontent.com/${{ github.repository }}/output/streak.svg"
+          sudo cp /tmp/streak.svg dist/streak.svg
+
       - name: Push all snakes to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:

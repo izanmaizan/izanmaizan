@@ -1,12 +1,12 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,40:1e3a8a,100:2563eb&height=200&text=Maizan%20Insani%20Akbar&fontSize=48&fontColor=e2e8f0&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20-%20System%20Analyst%20-%20Health-tech%20%26%20Computer%20Vision&descAlignY=60&descColor=93c5fd&descSize=16&section=header" width="100%" alt="Maizan Insani Akbar" />
+<img src="assets/header.svg" width="100%" alt="Maizan Insani Akbar" />
 
 <div align="center">
 
 **بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-izanmaizan.vercel.app-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://izanmaizan.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-izanmaizan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/izanmaizan/)
-[![Email](https://img.shields.io/badge/Email-izanmaizan%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:izanmaizan@gmail.com)
+[![Portfolio](assets/portfolio.svg)](https://izanmaizan.vercel.app)
+[![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/izanmaizan/)
+[![Email](assets/email.svg)](mailto:izanmaizan@gmail.com)
 
 </div>
 
@@ -55,6 +55,8 @@ Kode proyek ini bersifat private. Setiap proyek punya **repo studi kasus publik*
 | **NicFit** 🥇 | Pendamping berhenti merokok: tanya jawab RAG dan prediksi regresi linear | React · Express · MariaDB · Gemini | [nicfit-docs](https://github.com/izanmaizan/nicfit-docs) |
 | **CPSP** | Checkpoint truk semen: geofence, peringatan otomatis, SPK AHP + TOPSIS | React · Express · MariaDB | [cpsp-docs](https://github.com/izanmaizan/cpsp-docs) |
 | **agentOffice** | Kantor 3D berisi 15 agent AI dengan tool calling dan delegasi | Three.js · Express · LLM | [agentOffice-docs](https://github.com/izanmaizan/agentOffice-docs) |
+| **NearbyQ** | Chat anonim real-time per negara dengan terjemahan pesan. Tayang di [nearbyq.app](https://nearbyq.app) | Go · WebSocket · SvelteKit · Gemini | [nearbyq-docs](https://github.com/izanmaizan/nearbyq-docs) |
+| **inBlue** | Undangan digital untuk berbagai acara, 25 tema | TypeScript | [inblue-docs](https://github.com/izanmaizan/inblue-docs) |
 
 **Riset AI/CV publik:** [yolov11-cabai](https://github.com/izanmaizan/yolov11-cabai) · [PPE-Detection-YOLOv8](https://github.com/izanmaizan/PPE-Detection-YOLOv8) · [grade-coffee](https://github.com/izanmaizan/grade-coffee) (inspeksi green bean, dibukukan ISBN 978-623-185-791-0) · [bank-transaction-ml-analysis](https://github.com/izanmaizan/bank-transaction-ml-analysis)
 
@@ -83,12 +85,12 @@ Kode proyek ini bersifat private. Setiap proyek punya **repo studi kasus publik*
 
 <sub><i>Statistik hanya mencakup repo publik; aplikasi rumah sakit dikembangkan di repo private.</i></sub>
 
-<img src="https://streak-stats.demolab.com?user=izanmaizan&theme=dark&hide_border=true&background=020617&stroke=00d4ff&ring=1d4ed8&fire=38bdf8&currStreakLabel=00d4ff&sideLabels=7dd3fc&dates=64748b" width="60%" />
+<img src="https://raw.githubusercontent.com/izanmaizan/izanmaizan/output/streak.svg" alt="GitHub streak" width="60%" />
 
 <img src="https://raw.githubusercontent.com/izanmaizan/izanmaizan/output/snake-dark.svg" alt="contribution snake" width="98%" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:1e3a8a,100:0f172a&height=100&section=footer&animation=fadeIn" width="100%" />
+<img src="assets/footer.svg" width="100%" />
 
 <div align="center"><sub>Always start with <b>Bismillah</b> 🤲</sub></div>
