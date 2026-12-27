@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="Maizan Insani Akbar" />
+<img src="assets/banner.svg" width="100%" alt="Maizan Insani Akbar" />
 
 <div align="center">
 
